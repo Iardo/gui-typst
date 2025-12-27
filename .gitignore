@@ -1,0 +1,17 @@
+# include folders:
+# ignored folders:
+__pycache__/
+build/
+reports/
+.claude
+temps/*
+.roo
+
+# --------------------
+# include files:
+!.gitkeep
+
+# ignored files:
+.llms/env.md
+.llms/mem.md
+/CLAUDE.md
